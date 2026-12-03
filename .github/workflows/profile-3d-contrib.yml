@@ -1,0 +1,51 @@
+name: Generate profile contribution visuals
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "conf/github-profile-3d-contrib.json"
+      - ".github/workflows/profile-3d-contrib.yml"
+  schedule:
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: Generate 3D contribution SVGs
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate 3D contribution charts
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: conf/github-profile-3d-contrib.json
+
+      - name: Publish SVGs to output-3d-contrib branch
+        run: |
+          cp profile-3d-contrib/day.svg /tmp/day.svg
+          cp profile-3d-contrib/night.svg /tmp/night.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin output-3d-contrib >/dev/null 2>&1; then
+            git fetch origin output-3d-contrib
+            git checkout -B output-3d-contrib origin/output-3d-contrib
+          else
+            git checkout --orphan output-3d-contrib
+            git rm -rf . >/dev/null 2>&1 || true
+          fi
+          cp /tmp/day.svg day.svg
+          cp /tmp/night.svg night.svg
+          git add day.svg night.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update 3D contribution visuals"
+            git push origin output-3d-contrib
+          fi
