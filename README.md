@@ -2,7 +2,7 @@
 
 # devanshi kumari
 
-### Full-stack & Node.js developer building resilient systems, AI products, and thoughtful web experiences.
+### Full-stack developer building resilient systems, AI products, and thoughtful web experiences.
 
 [![GitHub](https://img.shields.io/badge/GitHub-@Devanshiheree-1A1B27?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Devanshiheree)
 [![npm](https://img.shields.io/badge/npm-~devanshikumariii-1A1B27?style=for-the-badge&logo=npm&logoColor=CB3837)](https://www.npmjs.com/~devanshikumariii)
@@ -13,7 +13,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=20&duration=3200&pause=900&color=38BDAE&center=true&vCenter=true&width=760&lines=Full-Stack+%26+Node.js+Developer;Ex-Data+Analysis+%26+AI+Intern+%40+Kixar;Author+of+async-resilience-toolkit+(npm);Head+of+R%26D+%40+Team+Ignitrons+%C2%B7+NEC+Rank+8;Author+of+Pleasing+Rancor+(50k%2B+views)" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=20&duration=3200&pause=900&color=38BDAE&center=true&vCenter=true&width=760&lines=Full-Stack+Developer;Ex-Data+Analysis+%26+AI+Intern+%40+Kixar;Author+of+async-resilience-toolkit+(npm);Head+of+R%26D+%40+Team+Ignitrons+%C2%B7+NEC+Rank+8;Author+of+Pleasing+Rancor+(50k%2B+views)" alt="Typing introduction" />
 </div>
 
 ---
